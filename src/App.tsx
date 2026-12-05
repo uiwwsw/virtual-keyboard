@@ -429,8 +429,8 @@ ${code
             <a
               href={
                 uiLanguage === "en"
-                  ? "https://github.com/uiwwsw/virtual-keyboard/blob/main/README.en.md#usage"
-                  : "https://github.com/uiwwsw/virtual-keyboard#usage"
+                  ? "https://github.com/uiwwsw/virtual-keyboard/blob/main/README.md#usage"
+                  : "https://github.com/uiwwsw/virtual-keyboard/blob/main/README.ko.md#usage"
               }
               target="_blank"
               rel="noreferrer"

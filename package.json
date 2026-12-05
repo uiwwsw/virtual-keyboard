@@ -11,13 +11,22 @@
   "license": "MIT",
   "keywords": [
     "react",
+    "react-virtual-keyboard",
     "virtual-keyboard",
+    "react-on-screen-keyboard",
     "on-screen-keyboard",
+    "onscreen-keyboard",
+    "touch-keyboard",
+    "korean-keyboard",
+    "hangul-keyboard",
     "hangul",
     "korean",
     "한글",
     "가상 키보드",
     "es-hangul",
+    "kiosk",
+    "numeric-keypad",
+    "pin-pad",
     "input-mode",
     "keypad"
   ],
@@ -76,7 +85,7 @@
     "vite": "^7.0.0",
     "vitest": "^5.0.5"
   },
-  "description": "React on-screen keyboard component with Korean two-set composition (via es-hangul), English, number and phone keypads, and input filters.",
+  "description": "React virtual keyboard (on-screen keyboard) component with Korean Hangul composition via es-hangul, plus English, number and phone keypads, custom layouts and input filters.",
   "sideEffects": false,
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
