@@ -23,6 +23,7 @@
   ],
   "status": "live",
   "page": {
+    "problem": "한글 키패드를 화면마다 다시 구현한다",
     "label": "웹 화면에 한글 입력 키보드를 띄우는 React 라이브러리",
     "steps": [
       {
