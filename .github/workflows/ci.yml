@@ -1,6 +1,7 @@
 name: Validate
 on:
-  # By hand, or by the Monday workspace run when main changed since the last check.
+  # Pull requests (free on public repos, so contributors see their PR checked), or by hand.
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
