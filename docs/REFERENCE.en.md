@@ -1,6 +1,6 @@
 # Reference
 
-Detail moved out of the [README](https://github.com/uiwwsw/virtual-keyboard/blob/main/README.en.md). Content is unchanged.
+Detail moved out of the [README](https://github.com/uiwwsw/virtual-keyboard/blob/main/README.md). Content is unchanged.
 
 ## Usage notes
 

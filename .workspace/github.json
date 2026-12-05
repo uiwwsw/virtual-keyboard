@@ -1,3 +1,3 @@
 {
-  "description": "React on-screen keyboard component. Korean two-set (dubeolsik) input composes syllables as you type (via es-hangul), plus English, number and phone keypads, custom layouts with macro keys, and input filters that also apply to paste."
+  "description": "React virtual keyboard (on-screen keyboard) with Korean two-set (dubeolsik) Hangul composition as you type (via es-hangul), plus English, number and phone keypads, custom layouts with macro keys, and input filters that also apply to paste."
 }
