@@ -19,7 +19,8 @@
   "status": "live",
   "page": {
     "problem": "화면 키패드의 한글 조합을 매번 직접 만든다",
-    "applicationCategory": "DeveloperApplication"
+    "applicationCategory": "DeveloperApplication",
+    "motion": "hangul"
   },
   "links": [
     {
