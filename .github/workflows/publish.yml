@@ -45,7 +45,6 @@ jobs:
         uses: actions/setup-node@v5
         with:
           node-version: "24"
-          registry-url: "https://registry.npmjs.org/"
           cache: "npm"
 
       - name: Install dependencies
@@ -60,23 +59,5 @@ jobs:
       - name: Verify browser behavior
         run: npm run test:e2e
 
-      - name: Check previous npm publisher
-        id: publisher
-        run: |
-          node --input-type=module <<'JS'
-          import { appendFileSync } from 'node:fs';
-          const name = '@uiwwsw/virtual-keyboard';
-          const response = await fetch('https://registry.npmjs.org/' + encodeURIComponent(name) + '/latest', {
-            redirect: 'error', signal: AbortSignal.timeout(15000)
-          });
-          if (!response.ok) throw new Error('npm publisher lookup failed: HTTP ' + response.status);
-          const pkg = await response.json();
-          if (pkg.name !== name || !pkg._npmUser?.name) throw new Error('Unexpected registry metadata');
-          // Keep the legacy fallback only while migrating token-published versions.
-          const legacy = !pkg._npmUser.trustedPublisher && pkg._npmUser.name !== 'GitHub Actions';
-          appendFileSync(process.env.GITHUB_OUTPUT, 'legacy=' + legacy + '\n');
-          JS
       - name: Publish to NPM
-        run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ steps.publisher.outputs.legacy == 'true' && secrets.NPM_TOKEN || '' }}
+        run: npm publish --registry=https://registry.npmjs.org --provenance --access public
