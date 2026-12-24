@@ -195,9 +195,6 @@ ${code
       <main id="top">
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <p className="eyebrow">
-              <span className="status-dot" /> REACT ON-SCREEN KEYBOARD
-            </p>
             <h1 id="hero-title">
               {t("React 화면 키보드로")}
               <br />
@@ -216,10 +213,6 @@ ${code
             </a>
           </div>
           <div className="hero-art" aria-hidden="true">
-            <div className="art-caption">
-              <span>HANGUL COMPOSITION</span>
-              <span>01 / 07</span>
-            </div>
             <div className="sample-word">
               ㅎ<span> + </span>ㅏ<span> + </span>ㄴ<span> = </span>
               <b>한</b>
@@ -231,26 +224,8 @@ ${code
               <span className="accent-key">ㄴ</span>
               <span>↵</span>
             </div>
-            <div className="art-bottom">
-              <span className="status-dot" />
-              {t("ㅎ + ㅏ + ㄴ = 한")}
-            </div>
           </div>
         </section>
-        <div className="feature-strip">
-          <span>
-            <b>{t("한글 조합")}</b>
-            {t("초성·중성·종성 조합")}
-          </span>
-          <span>
-            <b>{t("7가지 모드")}</b>
-            {t("입력에 맞춘 키패드")}
-          </span>
-          <span>
-            <b>React 18 · 19</b>
-            {t("컴포넌트 두 개")}
-          </span>
-        </div>
         <section
           id="playground"
           className="playground"
@@ -258,7 +233,6 @@ ${code
         >
           <div className="section-heading">
             <div>
-              <p className="eyebrow">PLAYGROUND</p>
               <h2 id="playground-title">{t("눌러보면 알 수 있어요.")}</h2>
             </div>
             <div className="theme-switch" role="group" aria-label={t("테마")}>
