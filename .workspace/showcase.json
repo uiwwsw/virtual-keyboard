@@ -6,9 +6,9 @@
   "en": "Virtual Keyboard",
   "category": "개발 도구",
   "symbol": "⌨",
-  "color": "#b6cddd",
+  "color": "#d34b35",
   "summary": "누르는 대로 한글이 조합되는 React 화면 키보드. ㅎ + ㅏ + ㄴ = 한",
-  "description": "웹 페이지에 화면 키보드를 띄워 한글, 영문, 숫자, 전화번호를 입력받는 React 라이브러리.",
+  "description": "밝은 테마와 어두운 테마에서 화면 키보드로 한글, 영문, 숫자, 전화번호를 입력받는 React 라이브러리.",
   "features": [
     "누르는 대로 글자가 합쳐지는 두벌식 입력",
     "조합 중에는 자모 하나씩 지워진다",
